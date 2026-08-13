@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta Escolar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="titulo">
+
+    <h1>COLEGIO NACIONAL CARMEN DE PEÑA</h1>
+
+    <h1>ENCUESTA SOBRE LA EXPERIENCIA ESCOLAR</h1>
+
+    <h1>3ro B.T.I.</h1>
+
+</div>
+
+
+<div class="contenedor">
+
+<form id="encuestaForm">
+
+    <!-- DATOS PERSONALES -->
+
+    <div class="datos">
+
+        <div class="datos-izquierda">
+
+            <h2>DATOS PERSONALES</h2>
+
+            <label>Bachillerato técnico en:</label>
+            <label><input type="radio" name="OP1" value="BTI" required> BTI</label>
+            <label><input type="radio" name="OP1" value="BTC"> BTC</label>
+            
+            <label>Curso</label>
+            <label><input type="radio" name="OP2" value="Primero" required> Primero</label>
+            <label><input type="radio" name="OP2" value="Segundo"> Segundo</label>
+            <label><input type="radio" name="OP2" value="Tercero"> Tercero</label>
+
+            <label>Nombre</label>
+            <input type="text" name="nombre" required>
+        </div>
+
+        <div class="logo">
+
+            <img src="logo.png.jpeg" width="600">
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h2>PREGUNTAS</h2>
+
+
+    <!-- PREGUNTA 1 -->
+
+    <p>1) ¿Qué te parece Carmen de Peña siendo alumno?</p>
+
+    <label><input type="radio" name="p1" value="Buen colegio" required> Buen colegio</label>
+    <label><input type="radio" name="p1" value="Normal"> Normal</label>
+    <label><input type="radio" name="p1" value="Mal colegio"> Mal colegio</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 2 -->
+
+    <p>2) ¿Te resulta difícil conseguir información sobre CNCP?</p>
+
+    <label><input type="radio" name="p2" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p2" value="Más o menos"> Más o menos</label>
+    <label><input type="radio" name="p2" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 3 -->
+
+    <p>3) ¿Sabes la historia del colegio?</p>
+
+    <label><input type="radio" name="p3" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p3" value="Más o menos"> Más o menos</label>
+    <label><input type="radio" name="p3" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 4 -->
+
+    <p>4) ¿Te sientes cómodo en el colegio?</p>
+
+    <label><input type="radio" name="p4" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p4" value="Más o menos"> Más o menos</label>
+    <label><input type="radio" name="p4" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 5 -->
+
+    <p>5) ¿Fue difícil conseguir el uniforme?</p>
+
+    <label><input type="radio" name="p5" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p5" value="Más o menos"> Más o menos</label>
+    <label><input type="radio" name="p5" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 6 -->
+
+    <p>6) ¿Cumplió tus expectativas el colegio?</p>
+
+    <label><input type="radio" name="p6" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p6" value="Más o menos"> Más o menos</label>
+    <label><input type="radio" name="p6" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 7 -->
+
+    <p>7) ¿Cómo calificas la enseñanza que recibes?</p>
+
+    <label><input type="radio" name="p7" value="Buena" required> Buena</label>
+    <label><input type="radio" name="p7" value="Normal"> Normal</label>
+    <label><input type="radio" name="p7" value="Mala"> Mala</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 8 -->
+
+    <p>8) ¿El colegio cuenta con suficientes materiales?</p>
+
+    <label><input type="radio" name="p8" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p8" value="Más o menos"> Más o menos</label>
+    <label><input type="radio" name="p8" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 9 -->
+
+    <p>9) ¿Te sientes seguro dentro del colegio?</p>
+
+    <label><input type="radio" name="p9" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p9" value="Más o menos"> Más o menos</label>
+    <label><input type="radio" name="p9" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 10 -->
+
+    <p>10) ¿Qué área te gustaría mejorar?</p>
+
+    <label><input type="radio" name="p10" value="Calidad educativa" required> Calidad educativa</label>
+    <label><input type="radio" name="p10" value="Infraestructura"> Infraestructura</label>
+    <label><input type="radio" name="p10" value="Seguridad"> Seguridad</label>
+    <label><input type="radio" name="p10" value="Limpieza"> Limpieza</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 11 -->
+
+    <p>11) ¿Recomendarías el colegio?</p>
+
+    <label><input type="radio" name="p11" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p11" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 12 -->
+
+    <p>12) ¿Consideras que las normas del colegio son justas?</p>
+
+    <label><input type="radio" name="p12" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p12" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 13 -->
+
+    <p>13) ¿El colegio informa bien sobre las actividades?</p>
+
+    <label><input type="radio" name="p13" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p13" value="No"> No</label>
+    <label><input type="radio" name="p13" value="Más o menos"> Más o menos</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 14 -->
+
+    <p>14) ¿Te informaron de la historia antes de ingresar?</p>
+
+    <label><input type="radio" name="p14" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p14" value="No"> No</label>
+    <label><input type="radio" name="p14" value="Más o menos"> Más o menos</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 15 -->
+
+    <p>15) ¿Sabes a quién acudir si tienes problemas?</p>
+
+    <label><input type="radio" name="p15" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p15" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 16 -->
+
+    <p>16) ¿Conoces los servicios del colegio?</p>
+
+    <label><input type="radio" name="p16" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p16" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 17 -->
+
+    <p>17) ¿Sabes dónde encontrar información oficial?</p>
+
+    <label><input type="radio" name="p17" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p17" value="No"> No</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 18 -->
+
+    <p>18) ¿El colegio brinda suficiente información?</p>
+
+    <label><input type="radio" name="p18" value="Sí" required> Sí</label>
+    <label><input type="radio" name="p18" value="No"> No</label>
+    <label><input type="radio" name="p18" value="Más o menos"> Más o menos</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 19 -->
+
+    <p>19) ¿Qué te parecen los materiales educativos?</p>
+
+    <label><input type="radio" name="p19" value="Buenos (suficientes)" required> Buenos (suficientes)</label>
+    <label><input type="radio" name="p19" value="Malos (mal estado-insuficiente)"> Malos (mal estado-insuficiente)</label>
+
+    <hr>
+
+
+    <!-- PREGUNTA 20 -->
+
+    <p>20) ¿Qué te pareció la encuesta?</p>
+
+    <label><input type="radio" name="p20" value="Aburrida" required> Aburrida</label>
+    <label><input type="radio" name="p20" value="Interesante"> Interesante</label>
+    <label><input type="radio" name="p20" value="Productiva"> Productiva</label>
+
+    <hr>
+
+
+    <button type="submit">Enviar encuesta</button>
+
+</form>
+
+</div>
+
+
+<!-- FIREBASE -->
+
+<script type="module">
+
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+    import {
+        getDatabase,
+        ref,
+        push
+    } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+    //Todo lo necesario de Firebase
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDXMd7WpGBVzg4G0dn6X6XqGRVTqIZA8b8",
+      authDomain: "encuesta-colegio-b9cfd.firebaseapp.com",
+      databaseURL: "https://encuesta-colegio-b9cfd-default-rtdb.firebaseio.com",
+      projectId: "encuesta-colegio-b9cfd",
+      storageBucket: "encuesta-colegio-b9cfd.firebasestorage.app",
+      messagingSenderId: "693551209702",
+      appId: "1:693551209702:web:6f6ef55c41eb86d0baef27"
+
+        
+
+    };
+
+
+    // Inicializar Firebase
+
+    const app = initializeApp(firebaseConfig);
+
+    const database = getDatabase(app);
+
+
+    // Obtener formulario
+
+    const form = document.getElementById("encuestaForm");
+
+
+    // Cuando se presione "Enviar encuesta"
+
+    form.addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+
+        // Obtener todos los datos del formulario
+
+        const datosFormulario = new FormData(form);
+
+        const respuestas = {};
+
+
+        datosFormulario.forEach((valor, nombre) => {
+
+            respuestas[nombre] = valor;
+
+        });
+
+
+        try {
+
+            // Guardar respuestas en Firebase
+
+            await push(
+                ref(database, "respuestas"),
+                respuestas
+            );
+
+
+            // Mostrar página de agradecimiento
+
+            document.body.innerHTML = `
+
+                <div style="
+                    height:100vh;
+                    display:flex;
+                    justify-content:center;
+                    align-items:center;
+                    flex-direction:column;
+                    font-family:Arial,sans-serif;
+                    background:#f4f6ff;
+                    text-align:center;
+                    padding:20px;
+                ">
+
+                    <h1 style="
+                        font-size:50px;
+                        color:#1d3557;
+                        margin-bottom:20px;
+                    ">
+                        ¡Gracias por completar la encuesta!
+                    </h1>
+
+                    <p style="
+                        font-size:22px;
+                        color:#333;
+                    ">
+                        Tus respuestas fueron enviadas correctamente.
+                    </p>
+
+                </div>
+
+            `;
+
+
+        } catch (error) {
+
+            console.error("Error al guardar:", error);
+
+            alert(
+                "No se pudieron enviar las respuestas. " +
+                "Revisa la conexión con Firebase."
+            );
+
+        }
+
+    });
+
+</script>
+
+
+</body>
+
+</html>
